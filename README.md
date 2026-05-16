@@ -110,7 +110,3 @@ http://localhost:5000
 ## Security Notice
 
 This project is for educational, portfolio, and demonstration purposes. It uses in-memory demo data and simple demo authentication. For production, add a real database, secure password hashing, input validation, stronger role permissions, audit logs, file scanning, backup policy, and deployment hardening.
-
-## Suggested GitHub Description
-
-A full-stack research lab management system built with React, TypeScript, Express, Socket.IO, and Recharts for managing researchers, projects, publications, grants, equipment bookings, experiments, inventory, tasks, and lab analytics.
